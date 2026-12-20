@@ -1,0 +1,126 @@
+{
+  "version": "3.3.10",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          653.8378378378377,
+          2126.8648648648646
+        ],
+        [
+          718.7027027027026,
+          2126.8648648648646
+        ],
+        [
+          718.7027027027026,
+          2205.243243243243
+        ],
+        [
+          653.8378378378377,
+          2205.243243243243
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "novest",
+      "score": null,
+      "points": [
+        [
+          824.108108108108,
+          2202.5405405405404
+        ],
+        [
+          913.2972972972972,
+          2202.5405405405404
+        ],
+        [
+          913.2972972972972,
+          2289.0270270270266
+        ],
+        [
+          824.108108108108,
+          2289.0270270270266
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "novest",
+      "score": null,
+      "points": [
+        [
+          564.6486486486485,
+          2086.324324324324
+        ],
+        [
+          618.7027027027026,
+          2086.324324324324
+        ],
+        [
+          618.7027027027026,
+          2172.8108108108104
+        ],
+        [
+          564.6486486486485,
+          2172.8108108108104
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          1439.9999999999998,
+          1254.142857142857
+        ],
+        [
+          1499.9999999999998,
+          1254.142857142857
+        ],
+        [
+          1499.9999999999998,
+          1305.5714285714284
+        ],
+        [
+          1439.9999999999998,
+          1305.5714285714284
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "DJI_20261208162753_0044_V.jpeg",
+  "imageData": null,
+  "imageHeight": 3024,
+  "imageWidth": 4032
+}

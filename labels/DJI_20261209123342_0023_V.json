@@ -1,0 +1,300 @@
+{
+  "version": "3.3.10",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          14.6666666666668,
+          537.037037037037
+        ],
+        [
+          166.51851851851865,
+          537.037037037037
+        ],
+        [
+          166.51851851851865,
+          755.5555555555555
+        ],
+        [
+          14.6666666666668,
+          755.5555555555555
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          129.4814814814816,
+          777.7777777777777
+        ],
+        [
+          299.85185185185196,
+          777.7777777777777
+        ],
+        [
+          299.85185185185196,
+          974.074074074074
+        ],
+        [
+          129.4814814814816,
+          974.074074074074
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          1877.6296296296296,
+          777.7777777777777
+        ],
+        [
+          2044.2962962962963,
+          777.7777777777777
+        ],
+        [
+          2044.2962962962963,
+          999.9999999999999
+        ],
+        [
+          1877.6296296296296,
+          999.9999999999999
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "novest",
+      "score": null,
+      "points": [
+        [
+          762.8148148148149,
+          1185.1851851851852
+        ],
+        [
+          951.7037037037037,
+          1185.1851851851852
+        ],
+        [
+          951.7037037037037,
+          1392.5925925925926
+        ],
+        [
+          762.8148148148149,
+          1392.5925925925926
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          1366.5185185185185,
+          1377.7777777777776
+        ],
+        [
+          1522.0740740740741,
+          1377.7777777777776
+        ],
+        [
+          1522.0740740740741,
+          1596.2962962962963
+        ],
+        [
+          1366.5185185185185,
+          1596.2962962962963
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          1048.0,
+          1262.9629629629628
+        ],
+        [
+          1162.8148148148148,
+          1262.9629629629628
+        ],
+        [
+          1162.8148148148148,
+          1448.148148148148
+        ],
+        [
+          1048.0,
+          1448.148148148148
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "novest",
+      "score": null,
+      "points": [
+        [
+          1181.3333333333333,
+          1292.5925925925926
+        ],
+        [
+          1299.851851851852,
+          1292.5925925925926
+        ],
+        [
+          1299.851851851852,
+          1518.5185185185185
+        ],
+        [
+          1181.3333333333333,
+          1518.5185185185185
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          2105.843137254902,
+          1968.3529411764705
+        ],
+        [
+          2301.921568627451,
+          1968.3529411764705
+        ],
+        [
+          2301.921568627451,
+          2158.5490196078435
+        ],
+        [
+          2105.843137254902,
+          2158.5490196078435
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "novest",
+      "score": null,
+      "points": [
+        [
+          2506.3492063492063,
+          2663.4920634920636
+        ],
+        [
+          2630.15873015873,
+          2663.4920634920636
+        ],
+        [
+          2630.15873015873,
+          2884.126984126984
+        ],
+        [
+          2506.3492063492063,
+          2884.126984126984
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          2655.5555555555557,
+          2674.6031746031745
+        ],
+        [
+          2747.6190476190477,
+          2674.6031746031745
+        ],
+        [
+          2747.6190476190477,
+          2853.968253968254
+        ],
+        [
+          2655.5555555555557,
+          2853.968253968254
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "DJI_20261209123342_0023_V.jpeg",
+  "imageData": null,
+  "imageHeight": 3072,
+  "imageWidth": 4096
+}

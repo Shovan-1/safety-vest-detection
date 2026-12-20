@@ -1,0 +1,98 @@
+{
+  "version": "3.3.10",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          2044.9999999999998,
+          749.4444444444445
+        ],
+        [
+          2250.555555555555,
+          749.4444444444445
+        ],
+        [
+          2250.555555555555,
+          1071.6666666666667
+        ],
+        [
+          2044.9999999999998,
+          1071.6666666666667
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          1956.111111111111,
+          505.00000000000006
+        ],
+        [
+          2133.8888888888887,
+          505.00000000000006
+        ],
+        [
+          2133.8888888888887,
+          838.3333333333334
+        ],
+        [
+          1956.111111111111,
+          838.3333333333334
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "novest",
+      "score": null,
+      "points": [
+        [
+          2533.8888888888887,
+          521.6666666666666
+        ],
+        [
+          2728.333333333333,
+          521.6666666666666
+        ],
+        [
+          2728.333333333333,
+          810.5555555555555
+        ],
+        [
+          2533.8888888888887,
+          810.5555555555555
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "DJI_20261208123202_0012_V.jpeg",
+  "imageData": null,
+  "imageHeight": 2160,
+  "imageWidth": 3840,
+  "description": ""
+}

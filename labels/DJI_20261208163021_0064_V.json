@@ -1,0 +1,39 @@
+{
+  "version": "3.3.10",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          794.4912280701757,
+          1026.3157894736842
+        ],
+        [
+          908.5263157894739,
+          1026.3157894736842
+        ],
+        [
+          908.5263157894739,
+          1163.157894736842
+        ],
+        [
+          794.4912280701757,
+          1163.157894736842
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "DJI_20261208163021_0064_V.jpeg",
+  "imageData": null,
+  "imageHeight": 3072,
+  "imageWidth": 4096
+}

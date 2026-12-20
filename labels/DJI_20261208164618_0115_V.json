@@ -1,0 +1,68 @@
+{
+  "version": "3.3.10",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "vest",
+      "score": null,
+      "points": [
+        [
+          2193.5,
+          1951.9999999999998
+        ],
+        [
+          2232.0714285714284,
+          1951.9999999999998
+        ],
+        [
+          2232.0714285714284,
+          2010.5714285714284
+        ],
+        [
+          2193.5,
+          2010.5714285714284
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "novest",
+      "score": null,
+      "points": [
+        [
+          1398.7012987012986,
+          1865.5714285714287
+        ],
+        [
+          1455.844155844156,
+          1865.5714285714287
+        ],
+        [
+          1455.844155844156,
+          1927.2597402597403
+        ],
+        [
+          1398.7012987012986,
+          1927.2597402597403
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "DJI_20261208164618_0115_V.jpeg",
+  "imageData": null,
+  "imageHeight": 3024,
+  "imageWidth": 4032
+}
