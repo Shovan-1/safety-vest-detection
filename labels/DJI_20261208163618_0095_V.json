@@ -3,7 +3,7 @@
   "flags": {},
   "shapes": [
     {
-      "label": "security",
+      "label": "security_guard",
       "score": null,
       "points": [
         [
@@ -32,7 +32,7 @@
       "kie_linking": []
     },
     {
-      "label": "security",
+      "label": "security_guard",
       "score": null,
       "points": [
         [

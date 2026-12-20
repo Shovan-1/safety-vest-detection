@@ -17,17 +17,17 @@
     "categories": [
         {
             "id": 1,
-            "name": "vest",
+            "name": "person_with_vest",
             "supercategory": ""
         },
         {
             "id": 2,
-            "name": "novest",
+            "name": "person_without_vest",
             "supercategory": ""
         },
         {
             "id": 3,
-            "name": "security",
+            "name": "security_guard",
             "supercategory": ""
         }
     ],

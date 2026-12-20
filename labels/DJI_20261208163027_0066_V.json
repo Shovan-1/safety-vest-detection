@@ -4,7 +4,7 @@
   "shapes": [
     {
       "kie_linking": [],
-      "label": "vest",
+      "label": "person_with_vest",
       "score": null,
       "points": [
         [
@@ -32,7 +32,7 @@
       "attributes": {}
     },
     {
-      "label": "novest",
+      "label": "person_without_vest",
       "score": null,
       "points": [
         [
@@ -61,7 +61,7 @@
       "kie_linking": []
     },
     {
-      "label": "novest",
+      "label": "person_without_vest",
       "score": null,
       "points": [
         [
@@ -90,7 +90,7 @@
       "kie_linking": []
     },
     {
-      "label": "novest",
+      "label": "person_without_vest",
       "score": null,
       "points": [
         [
